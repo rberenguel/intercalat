@@ -1,0 +1,7 @@
+[package]
+name = "intercalat"
+version = "0.1.0"
+edition = "2021"
+description = "Progressive English-to-German EPUB weaver and BOOX Picco packager"
+
+[dependencies]

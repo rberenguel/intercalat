@@ -1,0 +1,392 @@
+tier	en_lemma	pos	de_display	de_forms	note
+1	and	conj	und	und	
+1	but	conj	aber	aber	
+1	or	conj	oder	oder	
+1	not	adv	nicht	nicht	
+1	yes	interj	ja	ja	
+1	no	interj	nein / kein	nein,kein,keine,keinen,keinem,keiner	use nein for interjection, kein for determiner
+1	with	prep	mit	mit	takes dative
+1	without	prep	ohne	ohne	takes accusative
+1	here	adv	hier	hier	
+1	there	adv	dort	dort,da	
+1	now	adv	jetzt	jetzt	
+1	then	adv	dann	dann	
+1	always	adv	immer	immer	
+1	never	adv	nie	nie,niemals	
+1	today	adv	heute	heute	
+1	tonight	adv	heute Abend	heute Abend,heute Nacht	
+1	tomorrow	adv	morgen	morgen	
+1	yesterday	adv	gestern	gestern	
+1	again	adv	wieder	wieder	
+1	still	adv	noch	noch	adverb sense (not motionless)
+1	also	adv	auch	auch	
+1	very	adv	sehr	sehr	
+1	only	adv	nur	nur	
+1	maybe	adv	vielleicht	vielleicht	
+1	perhaps	adv	vielleicht	vielleicht	
+1	man	noun	der Mann	Mann,Mannes,Männer,Männern	always flip article
+1	woman	noun	die Frau	Frau,Frauen	always flip article
+1	city	noun	die Stadt	Stadt,Städte,Städten	always flip article
+1	town	noun	die Stadt	Stadt,Städte,Städten	always flip article
+1	house	noun	das Haus	Haus,Hauses,Häuser,Häusern	always flip article
+1	room	noun	das Zimmer	Zimmer,Zimmers,Zimmern	always flip article
+1	door	noun	die Tür	Tür,Türen	always flip article
+1	window	noun	das Fenster	Fenster,Fensters,Fenstern	always flip article
+1	street	noun	die Straße	Straße,Straßen	keep proper street names in English
+1	car	noun	das Auto	Auto,Autos	
+1	hotel	noun	das Hotel	Hotel,Hotels	keep proper hotel names in English
+1	name	noun	der Name	Name,Namen,Namens	
+1	day	noun	der Tag	Tag,Tages,Tage,Tagen	
+1	night	noun	die Nacht	Nacht,Nächte,Nächten	
+1	evening	noun	der Abend	Abend,Abends,Abende,Abenden	
+1	morning	noun	der Morgen	Morgen,Morgens	
+1	afternoon	noun	der Nachmittag	Nachmittag,Nachmittags,Nachmittage	
+1	time	noun	die Zeit	Zeit,Zeiten	
+1	hour	noun	die Stunde	Stunde,Stunden	
+1	minute	noun	die Minute	Minute,Minuten	
+1	year	noun	das Jahr	Jahr,Jahres,Jahre,Jahren	
+1	eye	noun	das Auge	Auge,Auges,Augen	
+1	face	noun	das Gesicht	Gesicht,Gesichts,Gesichter,Gesichtern	
+1	hand	noun	die Hand	Hand,Hände,Händen	
+1	head	noun	der Kopf	Kopf,Kopfes,Köpfe,Köpfen	
+1	mouth	noun	der Mund	Mund,Mundes,Münder	
+1	hair	noun	das Haar	Haar,Haares,Haare,Haaren	
+1	voice	noun	die Stimme	Stimme,Stimmen	
+1	word	noun	das Wort	Wort,Wortes,Wörter,Worte	
+1	book	noun	das Buch	Buch,Buches,Bücher,Büchern	
+1	chair	noun	der Stuhl	Stuhl,Stuhls,Stühle,Stühlen	
+1	table	noun	der Tisch	Tisch,Tisches,Tische,Tischen	
+1	glass	noun	das Glas	Glas,Glases,Gläser,Gläsern	
+1	water	noun	das Wasser	Wasser,Wassers	
+1	money	noun	das Geld	Geld,Geldes	
+1	police	noun	die Polizei	Polizei	
+1	policeman	noun	der Polizist	Polizist,Polizisten	
+1	gun	noun	die Waffe	Waffe,Waffen	
+1	blood	noun	das Blut	Blut,Blutes	
+1	father	noun	der Vater	Vater,Vaters,Väter	
+1	son	noun	der Sohn	Sohn,Sohnes,Söhne,Söhnen	
+1	boy	noun	der Junge	Junge,Jungen	
+1	girl	noun	das Mädchen	Mädchen,Mädchens	
+1	friend	noun	der Freund	Freund,Freundes,Freunde,Freunden,Freundin	
+1	husband	noun	der Ehemann	Ehemann,Ehemanns,Mann	
+1	wife	noun	die Ehefrau	Ehefrau,Frau	
+1	coat	noun	der Mantel	Mantel,Mantels,Mäntel	
+1	hat	noun	der Hut	Hut,Hutes,Hüte	
+1	shoe	noun	der Schuh	Schuh,Schuhes,Schuhe,Schuhen	
+1	shirt	noun	das Hemd	Hemd,Hemdes,Hemden	
+1	tie	noun	die Krawatte	Krawatte,Krawatten	noun sense only
+1	phone	noun	das Telefon	Telefon,Telefons,Telefone	noun sense
+1	telephone	noun	das Telefon	Telefon,Telefons,Telefone	
+1	newspaper	noun	die Zeitung	Zeitung,Zeitungen	
+1	cigarette	noun	die Zigarette	Zigarette,Zigaretten	
+1	sky	noun	der Himmel	Himmel,Himmels	
+1	mountain	noun	der Berg	Berg,Berges,Berge,Bergen	
+1	fire	noun	das Feuer	Feuer,Feuers	noun sense
+1	corner	noun	die Ecke	Ecke,Ecken	
+1	wall	noun	die Wand	Wand,Wände,Wänden	
+1	bed	noun	das Bett	Bett,Bettes,Betten	
+1	office	noun	das Büro	Büro,Büros	
+1	bank	noun	die Bank	Bank,Banken	financial institution
+1	business	noun	das Geschäft	Geschäft,Geschäfts,Geschäfte	
+1	truth	noun	die Wahrheit	Wahrheit	
+1	lie	noun	die Lüge	Lüge,Lügen	noun sense (falsehood)
+1	card	noun	die Karte	Karte,Karten	
+1	letter	noun	der Brief	Brief,Briefes,Briefe,Briefen	
+1	key	noun	der Schlüssel	Schlüssel,Schlüssels,Schlüsseln	
+1	finger	noun	der Finger	Finger,Fingers,Fingern	
+1	foot	noun	der Fuß	Fuß,Fußes,Füße,Füßen	
+1	neck	noun	der Hals	Hals,Halses,Hälse	
+1	good	adj	gut	gut,gute,guten,guter,gutes,gutem,besser,beste	
+1	bad	adj	schlecht	schlecht,schlechte,schlechten,schlechter,schlechtes	
+1	new	adj	neu	neu,neue,neuen,neuer,neues,neuem	
+1	old	adj	alt	alt,alte,alten,alter,altes,altem,älter	
+1	big	adj	groß	groß,große,großen,großer,großes,großem,größer	
+1	small	adj	klein	klein,kleine,kleinen,kleiner,kleines,kleinem	
+1	little	adj	klein / wenig	klein,kleine,kleinen,kleiner,kleines,wenig	
+1	long	adj	lang	lang,lange,langen,langer,langes,langem,länger	
+1	short	adj	kurz	kurz,kurze,kurzen,kurzer,kurzes,kurzem	
+1	red	adj	rot	rot,rote,roten,roter,rotes,rotem	
+1	green	adj	grün	grün,grüne,grünen,grüner,grünes,grünem	
+1	blue	adj	blau	blau,blaue,blauen,blauer,blaues,blauem	
+1	black	adj	schwarz	schwarz,schwarze,schwarzen,schwarzer,schwarzes,schwarzem	
+1	white	adj	weiß	weiß,weiße,weißen,weißer,weißes,weißem	
+1	gray	adj	grau	grau,graue,grauen,grauer,graues,grauem	
+1	brown	adj	braun	braun,braune,braunen,brauner,braunes,braunem	
+1	yellow	adj	gelb	gelb,gelbe,gelben,gelber,gelbes,gelbem	
+1	dark	adj	dunkel	dunkel,dunkle,dunklen,dunkler,dunkles,dunklem	
+1	ugly	adj	hässlich	hässlich,hässliche,hässlichen,hässlicher,hässliches	
+1	pretty	adj	hübsch	hübsch,hübsche,hübschen,hübscher,hübsches	adjective sense (not adverb fairly)
+1	tall	adj	hoch / groß	hoch,hohe,hohen,hoher,groß,große	
+1	thick	adj	dick	dick,dicke,dicken,dicker,dickes	
+1	dead	adj	tot	tot,tote,toten,toter,totes	
+1	first	adj	erste	erste,ersten,erster,erstes,erstem,zuerst	
+1	second	adj	zweite	zweite,zweiten,zweiter,zweites,zweitem	
+1	third	adj	dritte	dritte,dritten,dritter,drittes,drittem	
+1	last	adj	letzte	letzte,letzten,letzter,letztes,letztem	adjective sense
+1	next	adj	nächste	nächste,nächsten,nächster,nächstes,nächstem	
+1	other	adj	andere	andere,anderen,anderer,anderes,anderem	
+1	same	adj	gleiche	gleiche,gleichen,gleicher,gleiches,selbe	
+1	sure	adj	sicher	sicher,sichere,sicheren	
+1	safe	adj	sicher	sicher,sichere,sicheren	
+1	wrong	adj	falsch	falsch,falsche,falschen,falscher,falsches	
+1	open	adj	offen	offen,offene,offenen,offener,offenes	
+1	cold	adj	kalt	kalt,kalte,kalten,kalter,kaltes,kaltem	
+1	hot	adj	heiß	heiß,heiße,heißen,heißer,heißes	
+1	warm	adj	warm	warm,warme,warmen,warmer,warmes	
+1	quiet	adj	ruhig	ruhig,ruhige,ruhigen,leise	
+1	loud	adj	laut	laut,laute,lauten,lauter	
+1	fast	adj	schnell	schnell,schnelle,schnellen,schneller	
+1	slow	adj	langsam	langsam,langsame,langsamen,langsamer	
+1	strong	adj	stark	stark,starke,starken,starker,stärker	
+1	young	adj	jung	jung,junge,jungen,junger,junges,jünger	
+1	glad	adj	froh	froh,frohe	
+1	tired	adj	müde	müde,müden	
+1	ready	adj	bereit	bereit	
+1	alone	adj	allein	allein,alleine	
+1	two	num	zwei	zwei	
+1	three	num	drei	drei	
+1	four	num	vier	vier	
+1	five	num	fünf	fünf	
+1	six	num	sechs	sechs	
+1	seven	num	sieben	sieben	
+1	eight	num	acht	acht	
+1	nine	num	neun	neun	
+1	ten	num	zehn	zehn	
+1	twenty	num	zwanzig	zwanzig	
+1	thirty	num	dreißig	dreißig	
+1	forty	num	vierzig	vierzig	
+1	fifty	num	fünfzig	fünfzig	
+1	hundred	num	hundert	hundert	
+1	thousand	num	tausend	tausend	
+2	i	pron	ich	ich,mich,mir	flip with German verbs/clauses from Ch 2+
+2	you	pron	du / Sie	du,dich,dir,Sie,Ihnen	flip with German verbs/clauses from Ch 2+
+2	he	pron	er	er,ihn,ihm	flip with German verbs/clauses from Ch 2+
+2	she	pron	sie	sie,ihr	flip with German verbs/clauses from Ch 2+
+2	we	pron	wir	wir,uns	flip with German verbs/clauses from Ch 2+
+2	they	pron	sie	sie,ihnen	flip with German verbs/clauses from Ch 2+
+2	be	verb	sein (ist / war)	sein,bin,bist,ist,sind,war,waren,gewesen	flip inside German clauses (keep EN auxiliary inside EN clauses)
+2	have	verb	haben (hat / hatte)	haben,habe,hast,hat,hatte,hatten,gehabt	flip inside German clauses (keep EN auxiliary inside EN clauses)
+2	can	verb	können (kann / konnte)	können,kann,kannst,konnte,konnten	flip inside German clauses
+2	from	prep	von / aus	von,vom,aus	flip with already-known nouns; keep EN before brand-new nouns
+2	to	prep	zu / nach	zu,zum,zur,nach	flip with already-known nouns; keep EN before brand-new nouns
+2	on	prep	auf / an	auf,an,am	flip with already-known nouns; keep EN before brand-new nouns
+2	in	prep	in	in,im,ins	flip with already-known nouns; keep EN before brand-new nouns
+2	say	verb	sagen	sagen,sage,sagst,sagt,sagte,sagten,gesagt	
+2	ask	verb	fragen	fragen,frage,fragst,fragt,fragte,fragten,gefragt	
+2	tell	verb	erzählen / sagen	erzählen,erzählte,erzählten,erzählt,sagen,sagte	
+2	know	verb	wissen / kennen	wissen,weiß,weißt,wusste,wussten,gewusst,kennen,kenne,kennt,kannte	
+2	think	verb	denken	denken,denke,denkst,denkt,dachte,dachten,gedacht	
+2	see	verb	sehen	sehen,sehe,siehst,sieht,sah,sahen,gesehen	
+2	hear	verb	hören	hören,höre,hörst,hört,hörte,hörten,gehört	
+2	look	verb	schauen / blicken	schauen,schaute,blicken,blickte,aussehen,sah aus	
+2	go	verb	gehen	gehen,gehe,gehst,geht,ging,gingen,gegangen	
+2	come	verb	kommen	kommen,komme,kommst,kommt,kam,kamen,gekommen	
+2	walk	verb	gehen / laufen	gehen,ging,laufen,lief,liefen	
+2	run	verb	rennen / laufen	rennen,rannte,laufen,lief,liefen	
+2	wait	verb	warten	warten,warte,wartet,wartete,warteten,gewartet	
+2	sit	verb	sitzen	sitzen,sitze,sitzt,saß,saßen,gesessen	
+2	stand	verb	stehen	stehen,stehe,steht,stand,standen,gestanden	
+2	drink	verb	trinken	trinken,trinke,trinkt,trank,tranken,getrunken	
+2	eat	verb	essen	essen,esse,isst,aß,aßen,gegessen	
+2	sleep	verb	schlafen	schlafen,schlafe,schläft,schlief,schliefen,geschlafen	
+2	work	verb	arbeiten	arbeiten,arbeite,arbeitet,arbeitete,gearbeitet	
+2	live	verb	leben / wohnen	leben,lebte,wohnen,wohne,wohnt,wohnte	
+2	die	verb	sterben	sterben,stirbt,starb,starben,gestorben	
+2	kill	verb	töten	töten,töte,tötet,tötete,töteten,getötet	
+2	shoot	verb	schießen	schießen,schießt,schoss,schossen,geschossen	
+2	want	verb	wollen	wollen,will,willst,wollte,wollten,gewollt	
+2	need	verb	brauchen	brauchen,brauche,braucht,brauchte,brauchten,gebraucht	
+2	find	verb	finden	finden,finde,findet,fand,fanden,gefunden	
+2	give	verb	geben	geben,gebe,gibst,gibt,gab,gaben,gegeben	
+2	take	verb	nehmen	nehmen,nehme,nimmst,nimmt,nahm,nahmen,genommen	
+2	make	verb	machen	machen,mache,machst,macht,machte,machten,gemacht	
+2	help	verb	helfen	helfen,helfe,hilft,half,halfen,geholfen	
+2	talk	verb	reden / sprechen	reden,redete,sprechen,spricht,sprach,sprachen	
+2	speak	verb	sprechen	sprechen,spreche,sprichst,spricht,sprach,sprachen,gesprochen	
+2	read	verb	lesen	lesen,lese,liest,las,lasen,gelesen	
+2	write	verb	schreiben	schreiben,schreibe,schreibt,schrieb,schrieben,geschrieben	
+2	smile	verb	lächeln	lächeln,lächle,lächelt,lächelte,lächelten,gelächelt	
+2	laugh	verb	lachen	lachen,lache,lacht,lachte,lachten,gelacht	
+2	answer	verb	antworten	antworten,antwortete,antworteten,geantwortet	
+2	reply	verb	antworten	antworten,antwortete,erwiderte	
+2	remember	verb	sich erinnern	erinnern,erinnere,erinnerte,erinnert	
+2	forget	verb	vergessen	vergessen,vergisst,vergaß,vergaßen	
+2	believe	verb	glauben	glauben,glaube,glaubst,glaubt,glaubte,geglaubt	
+2	understand	verb	verstehen	verstehen,verstehe,versteht,verstand,verstanden	
+2	feel	verb	fühlen	fühlen,fühle,fühlt,fühlte,gefühlt	
+2	try	verb	versuchen	versuchen,versuche,versucht,versuchte,versucht	
+2	begin	verb	beginnen	beginnen,beginne,beginnt,begann,begannen,begonnen	
+2	stay	verb	bleiben	bleiben,bleibe,bleibt,blieb,blieben,geblieben	
+2	bring	verb	bringen	bringen,bringe,bringt,brachte,brachten,gebracht	
+2	send	verb	schicken	schicken,schicke,schickt,schickte,geschickt	
+2	pay	verb	bezahlen	bezahlen,bezahle,bezahlt,bezahlte,bezahlt	
+2	buy	verb	kaufen	kaufen,kaufe,kauft,kaufte,gekauft	
+2	sell	verb	verkaufen	verkaufen,verkaufe,verkauft,verkaufte	
+2	play	verb	spielen	spielen,spiele,spielt,spielte,gespielt	
+2	hold	verb	halten	halten,halte,hält,hielt,hielten,gehalten	
+2	pull	verb	ziehen	ziehen,ziehe,zieht,zog,zogen,gezogen	
+2	push	verb	schieben / drücken	schieben,schob,drücken,drückte	
+2	turn	verb	drehen	drehen,drehte,wandte	
+2	move	verb	bewegen	bewegen,bewegte,bewegt	
+2	fall	verb	fallen	fallen,fällt,fiel,fielen,gefallen	
+2	hit	verb	schlagen / treffen	schlagen,schlug,treffen,traf	
+2	fight	verb	kämpfen	kämpfen,kämpfte,kämpften,gekämpft	
+2	win	verb	gewinnen	gewinnen,gewinnt,gewann,gewannen,gewonnen	
+2	lose	verb	verlieren	verlieren,verliert,verlor,verloren	
+2	show	verb	zeigen	zeigen,zeige,zeigt,zeigte,gezeigt	
+2	hide	verb	verstecken	verstecken,versteckte,versteckt	
+2	follow	verb	folgen	folgen,folge,folgt,folgte,gefolgt	
+2	meet	verb	treffen	treffen,treffe,trifft,traf,trafen,getroffen	
+2	drive	verb	fahren	fahren,fahre,fährt,fuhr,fuhren,gefahren	
+2	carry	verb	tragen	tragen,trage,trägt,trug,trugen,getragen	
+2	wear	verb	tragen	tragen,trage,trägt,trug,trugen,getragen	
+2	smoke	verb	rauchen	rauchen,rauche,raucht,rauchte,geraucht	
+2	body	noun	der Körper	Körper,Körpers,Körpern	
+2	arm	noun	der Arm	Arm,Armes,Arme,Armen	
+2	leg	noun	das Bein	Bein,Beines,Beine,Beinen	
+2	shoulder	noun	die Schulter	Schulter,Schultern	
+2	back	noun	der Rücken	Rücken,Rückens	noun sense (anatomy)
+2	chest	noun	die Brust	Brust,Brüste	
+2	heart	noun	das Herz	Herz,Herzens,Herzen	
+2	pocket	noun	die Tasche	Tasche,Taschen	
+2	bag	noun	die Tasche	Tasche,Taschen	
+2	floor	noun	der Boden	Boden,Bodens,Böden	
+2	stair	noun	die Treppe	Treppe,Treppen	
+2	step	noun	der Schritt	Schritt,Schrittes,Schritte,Schritten	
+2	hall	noun	der Flur	Flur,Flurs,Flure	
+2	kitchen	noun	die Küche	Küche,Küchen	
+2	desk	noun	der Schreibtisch	Schreibtisch,Schreibtisches,Schreibtische	
+2	light	noun	das Licht	Licht,Lichtes,Lichter	noun sense
+2	shadow	noun	der Schatten	Schatten,Schattens	
+2	sun	noun	die Sonne	Sonne	
+2	rain	noun	der Regen	Regen,Regens	
+2	wind	noun	der Wind	Wind,Windes	
+2	air	noun	die Luft	Luft	
+2	ground	noun	der Boden	Boden,Bodens	
+2	road	noun	die Straße	Straße,Straßen	
+2	sidewalk	noun	der Bürgersteig	Bürgersteig,Bürgersteigs	
+2	building	noun	das Gebäude	Gebäude,Gebäudes,Gebäuden	
+2	shop	noun	der Laden	Laden,Ladens,Läden	
+2	store	noun	der Laden	Laden,Ladens,Läden	
+2	restaurant	noun	das Restaurant	Restaurant,Restaurants	
+2	station	noun	der Bahnhof	Bahnhof,Bahnhofs,Bahnhöfe	
+2	train	noun	der Zug	Zug,Zuges,Züge	
+2	clock	noun	die Uhr	Uhr,Uhren	
+2	bell	noun	die Klingel	Klingel,Klingeln,Glocke	
+2	sound	noun	das Geräusch	Geräusch,Geräusches,Geräusche	
+2	noise	noun	der Lärm	Lärm,Lärms	
+2	question	noun	die Frage	Frage,Fragen	
+2	story	noun	die Geschichte	Geschichte,Geschichten	
+2	thing	noun	das Ding / die Sache	Ding,Dinge,Sache,Sachen	
+2	place	noun	der Ort	Ort,Ortes,Orte,Platz	
+2	way	noun	der Weg	Weg,Weges,Wege,Wegen	
+2	side	noun	die Seite	Seite,Seiten	
+2	end	noun	das Ende	Ende,Endes	
+2	part	noun	der Teil	Teil,Teils,Teile,Teilen	
+2	world	noun	die Welt	Welt,Welten	
+2	life	noun	das Leben	Leben,Lebens	
+2	death	noun	der Tod	Tod,Todes	
+2	murder	noun	der Mord	Mord,Mordes,Morde	
+2	killer	noun	der Mörder	Mörder,Mörders,Mördern	
+2	bullet	noun	die Kugel	Kugel,Kugeln	
+2	knife	noun	das Messer	Messer,Messers,Messern	
+2	shot	noun	der Schuss	Schuss,Schusses,Schüsse,Schüssen	noun sense only
+2	trouble	noun	der Ärger	Ärger,Ärgers	
+2	fear	noun	die Angst	Angst,Ängste	
+2	hope	noun	die Hoffnung	Hoffnung,Hoffnungen	
+2	idea	noun	die Idee	Idee,Ideen	
+2	reason	noun	der Grund	Grund,Grundes,Gründe	
+2	chance	noun	die Chance	Chance,Chancen	
+2	luck	noun	das Glück	Glück,Glücks	
+2	plan	noun	der Plan	Plan,Plans,Pläne	
+2	secret	noun	das Geheimnis	Geheimnis,Geheimnisses,Geheimnisse	
+2	law	noun	das Gesetz	Gesetz,Gesetzes,Gesetze	
+2	jail	noun	das Gefängnis	Gefängnis,Gefängnisses	
+2	chief	noun	der Chef	Chef,Chefs	
+2	doctor	noun	der Arzt	Arzt,Arztes,Ärzte	
+2	lawyer	noun	der Anwalt	Anwalt,Anwalts,Anwälte	
+2	maid	noun	das Dienstmädchen	Dienstmädchen,Dienstmädchens	
+2	crowd	noun	die Menge	Menge,Mengen	
+2	people	noun	die Leute	Leute,Leuten,Menschen	
+2	person	noun	die Person	Person,Personen	
+2	family	noun	die Familie	Familie,Familien	
+2	mother	noun	die Mutter	Mutter,Mütter	
+2	brother	noun	der Bruder	Bruder,Bruders,Brüder	
+2	sister	noun	die Schwester	Schwester,Schwestern	
+2	daughter	noun	die Tochter	Tochter,Töchter	
+2	child	noun	das Kind	Kind,Kindes,Kinder,Kindern	
+2	dog	noun	der Hund	Hund,Hundes,Hunde,Hunden	
+2	horse	noun	das Pferd	Pferd,Pferdes,Pferde	
+2	food	noun	das Essen	Essen,Essens	
+2	coffee	noun	der Kaffee	Kaffee,Kaffees	
+2	beer	noun	das Bier	Bier,Bieres,Biere	
+2	wine	noun	der Wein	Wein,Weines,Weine	
+2	bottle	noun	die Flasche	Flasche,Flaschen	
+2	cup	noun	die Tasse	Tasse,Tassen	
+2	mirror	noun	der Spiegel	Spiegel,Spiegels	
+2	picture	noun	das Bild	Bild,Bildes,Bilder	
+2	suit	noun	der Anzug	Anzug,Anzugs,Anzüge	
+2	dress	noun	das Kleid	Kleid,Kleides,Kleider	
+2	glove	noun	der Handschuh	Handschuh,Handschuhe	
+2	ring	noun	der Ring	Ring,Ringes,Ringe	
+2	gold	noun	das Gold	Gold,Goldes	
+2	silver	noun	das Silber	Silber,Silbers	
+2	iron	noun	das Eisen	Eisen,Eisens	
+2	stone	noun	der Stein	Stein,Steines,Steine	
+2	wood	noun	das Holz	Holz,Holzes	
+2	week	noun	die Woche	Woche,Wochen	
+2	month	noun	der Monat	Monat,Monats,Monate	
+2	war	noun	der Krieg	Krieg,Krieges,Kriege	
+2	peace	noun	der Frieden	Frieden,Friedens	
+2	strike	noun	der Streik	Streik,Streiks	noun sense (labor)
+2	mine	noun	die Mine	Mine,Minen	noun sense (mining)
+2	miner	noun	der Bergarbeiter	Bergarbeiter,Bergarbeitern	
+2	color	noun	die Farbe	Farbe,Farben	
+2	stranger	noun	der Fremde	Fremde,Fremden,Fremder	
+2	smile	noun	das Lächeln	Lächeln,Lächelns	
+2	lip	noun	die Lippe	Lippe,Lippen	
+2	eye	noun	das Auge	Auge,Augen	
+2	hat	noun	der Hut	Hut,Hüte	
+2	because	conj	weil	weil	
+2	when	conj	wenn / als	wenn,als,wann	
+2	if	conj	wenn / falls	wenn,falls,ob	
+2	before	prep	vor / bevor	vor,bevor	
+2	after	prep	nach / nachdem	nach,nachdem	
+2	under	prep	unter	unter	
+2	over	prep	über	über	
+2	between	prep	zwischen	zwischen	
+2	behind	prep	hinter	hinter	
+2	near	prep	nahe / neben	nahe,neben,in der Nähe	
+2	around	prep	um / herum	um,herum	
+2	through	prep	durch	durch	
+2	against	prep	gegen	gegen	
+2	until	conj	bis	bis	
+2	while	conj	während	während	
+2	nothing	pron	nichts	nichts	
+2	something	pron	etwas	etwas	
+2	everything	pron	alles	alles	
+2	anything	pron	etwas / irgendetwas	etwas,irgendetwas	
+2	nobody	pron	niemand	niemand,niemanden	
+2	somebody	pron	jemand	jemand,jemanden	
+2	someone	pron	jemand	jemand,jemanden	
+2	everyone	pron	alle / jeder	alle,jeder,jeden	
+2	everybody	pron	alle / jeder	alle,jeder	
+2	many	adj	viele	viele,vielen,vieler	
+2	much	adj	viel	viel,viele	
+2	more	adv	mehr	mehr	
+2	most	adj	meiste	meiste,meisten	
+2	few	adj	wenige / ein paar	wenige,ein paar	
+2	enough	adv	genug	genug	
+2	too	adv	zu / auch	zu,auch	
+2	almost	adv	fast	fast	
+2	already	adv	schon	schon,bereits	
+2	soon	adv	bald	bald	
+2	later	adv	später	später	
+2	early	adj	früh	früh,früher	
+2	late	adj	spät	spät,später	
+2	together	adv	zusammen	zusammen	
+2	away	adv	weg	weg,fort	
+2	downstairs	adv	unten / nach unten	unten,nach unten	
+2	upstairs	adv	oben / nach oben	oben,nach oben	
+2	outside	adv	draußen	draußen	
+2	inside	adv	drinnen	drinnen	
