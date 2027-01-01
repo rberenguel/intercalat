@@ -84,9 +84,10 @@ Every Flash subagent outputs a single JSON file matching this schema:
   ],
   "introduced_words": [
     {
-      "en_lemma": "house",
-      "de_display": "das Haus",
-      "de_forms": ["Haus", "Hauses", "Häuser"]
+      "en_lemma": "step",
+      "de_display": "die Stufe",
+      "de_forms": ["Stufe", "Stufen"],
+      "context_gloss": "stair / ladder step"
     }
   ],
   "notes": "Optional short note on tricky idioms or homonyms."

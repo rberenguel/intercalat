@@ -4,7 +4,7 @@
 
 Turn any English book (Standard Ebooks repo or DRM-free `.epub`) into a **progressive English → German EPUB** for vocabulary immersion: clean English for the opening two paragraphs, ramping steadily through German vocabulary and grammar until the final chapter is 100% natural German — formatted specifically for basic e-ink readers like the **BOOX Picco**.
 
-Each chapter appends compact progress stats (German %, newly flipped words, cumulative vocabulary, and a spoiler-free list of new words).
+Each chapter appends compact progress stats (German %, newly flipped words, cumulative vocabulary, and an in-context end-of-chapter glossary like `der Schritt (ladder step)` while keeping the prose itself free of inline translations).
 
 ## Quickstart
 

@@ -53,7 +53,7 @@ USAGE:
   intercalat ingest-epub --epub <file.epub> --book <dir>
   intercalat plan --book <dir> [--seed data/a1_core_vocab.tsv] [--ramp fast|gradual|slow]
   intercalat prompt --book <dir> (--chapter <N> | --chapters <1,2,3> | --all)
-  intercalat validate --book <dir> (--chapter <N> | --all)
+  intercalat validate --book <dir> (--chapter <N> | --all) [--vocab-format table|list]
   intercalat sync-ledger --book <dir>
   intercalat build-epub --book <dir> --output <file.epub> [--chapters <1,2,3>] [--suffix "Preview"] [--cover <cover.jpg>]
   intercalat status --book <dir>
@@ -321,6 +321,7 @@ fn cmd_prompt(args: &[String]) -> Result<String, String> {
 fn cmd_validate(args: &[String]) -> Result<String, String> {
     let book_dir = require_book(args)?;
     let targets = resolve_chapters(&book_dir, args)?;
+    let vocab_format = arg_value(args, "--vocab-format").unwrap_or_else(|| "table".to_string());
     let mut lines = Vec::new();
     let mut any_failed = false;
 
@@ -329,7 +330,7 @@ fn cmd_validate(args: &[String]) -> Result<String, String> {
         if !tr_path.exists() && has_flag(args, "--all") {
             continue;
         }
-        let res = validate::validate_chapter(&book_dir, ch)?;
+        let res = validate::validate_chapter(&book_dir, ch, &vocab_format)?;
         lines.push(res.summary_line);
         for err in &res.errors {
             lines.push(format!("  ERROR: {}", err));

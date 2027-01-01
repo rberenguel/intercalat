@@ -21,7 +21,11 @@ pub struct ValidationResult {
 }
 
 /// Validate a translated chapter JSON, compute stats, write `.report.json`, and render Picco-safe `.xhtml`.
-pub fn validate_chapter(book_dir: &Path, chapter_num: usize) -> Result<ValidationResult, String> {
+pub fn validate_chapter(
+    book_dir: &Path,
+    chapter_num: usize,
+    vocab_format: &str,
+) -> Result<ValidationResult, String> {
     let book_raw = fs::read_to_string(book_dir.join("work/book.json"))
         .map_err(|e| format!("failed to read work/book.json: {}", e))?;
     let plan_raw = fs::read_to_string(book_dir.join("work/vocab_plan.json"))
@@ -176,12 +180,27 @@ pub fn validate_chapter(book_dir: &Path, chapter_num: usize) -> Result<Validatio
 
     // Also collect introduced_words from this translated chapter
     let mut introduced_display: Vec<String> = Vec::new();
+    let mut introduced_entries: Vec<(String, String)> = Vec::new(); // (de_display, context_gloss or en_lemma)
     if let Some(intro_arr) = tr.get("introduced_words").and_then(|v| v.as_array()) {
         for item in intro_arr {
             if let Some(de) = item.get("de_display").and_then(|v| v.as_str()) {
                 let trimmed = de.trim();
+                let gloss = item
+                    .get("context_gloss")
+                    .and_then(|v| v.as_str())
+                    .map(|s| s.trim())
+                    .filter(|s| !s.is_empty())
+                    .or_else(|| {
+                        item.get("en_lemma")
+                            .and_then(|v| v.as_str())
+                            .map(|s| s.trim())
+                            .filter(|s| !s.is_empty())
+                    })
+                    .unwrap_or("")
+                    .to_string();
                 if !trimmed.is_empty() && !introduced_display.iter().any(|x| x == trimmed) {
                     introduced_display.push(trimmed.to_string());
+                    introduced_entries.push((trimmed.to_string(), gloss));
                 }
                 for part in trimmed.split_whitespace() {
                     let clean = part.trim_matches(|c: char| !c.is_alphabetic());
@@ -407,7 +426,8 @@ pub fn validate_chapter(book_dir: &Path, chapter_num: usize) -> Result<Validatio
             new_words_count,
             planned_cum_words,
             german_pct,
-            &introduced_display,
+            &introduced_entries,
+            vocab_format,
         );
         let xhtml_path = book_dir.join(format!("work/chapters/chapter-{:02}.xhtml", chapter_num));
         fs::write(&xhtml_path, rendered)
@@ -460,7 +480,8 @@ fn render_picco_chapter_xhtml(
     new_words_count: usize,
     cumulative_words: usize,
     german_pct: f64,
-    introduced_display: &[String],
+    introduced_entries: &[(String, String)],
+    vocab_format: &str,
 ) -> String {
     let mut out = String::new();
     let heading_text = if title_de.starts_with(ordinal) {
@@ -538,16 +559,38 @@ fn render_picco_chapter_xhtml(
     ));
     out.push_str("    </ul>\n");
 
-    if !introduced_display.is_empty() {
-        let list = introduced_display
-            .iter()
-            .map(|s| xhtml::escape_xml_text(s))
-            .collect::<Vec<_>>()
-            .join(" · ");
-        out.push_str(&format!(
-            "    <p class=\"vocab\"><strong>Neu:</strong> {}</p>\n",
-            list
-        ));
+    if !introduced_entries.is_empty() {
+        out.push_str("    <h3>Neue Wörter</h3>\n");
+        if vocab_format == "list" {
+            out.push_str("    <ul class=\"vocab\">\n");
+            for (de, gloss) in introduced_entries {
+                if gloss.is_empty() {
+                    out.push_str(&format!(
+                        "      <li><strong>{}</strong></li>\n",
+                        xhtml::escape_xml_text(de)
+                    ));
+                } else {
+                    out.push_str(&format!(
+                        "      <li><strong>{}</strong> ({})</li>\n",
+                        xhtml::escape_xml_text(de),
+                        xhtml::escape_xml_text(gloss)
+                    ));
+                }
+            }
+            out.push_str("    </ul>\n");
+        } else {
+            out.push_str("    <table class=\"vocab-table\">\n");
+            out.push_str("      <tbody>\n");
+            for (de, gloss) in introduced_entries {
+                out.push_str(&format!(
+                    "        <tr><td><strong>{}</strong></td><td>{}</td></tr>\n",
+                    xhtml::escape_xml_text(de),
+                    xhtml::escape_xml_text(gloss)
+                ));
+            }
+            out.push_str("      </tbody>\n");
+            out.push_str("    </table>\n");
+        }
     }
 
     out.push_str("  </div>\n");

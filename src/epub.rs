@@ -231,6 +231,17 @@ hr {
 .stats .vocab {
   margin-top: 0.5em;
 }
+.vocab-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.4em;
+}
+.vocab-table td {
+  vertical-align: top;
+  text-align: left;
+  padding: 0.2em 0.35em 0.2em 0;
+  border-bottom: 1px solid #ccc;
+}
 .cover {
   margin: 0;
   padding: 0;

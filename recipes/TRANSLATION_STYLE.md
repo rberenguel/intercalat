@@ -85,11 +85,11 @@ Because word-by-word swapping breaks down once ~45–55% of words are German (es
 
 ---
 
-## 7. End-of-Chapter Stats Block
+## 7. End-of-Chapter Stats & In-Context Glossary
 
-At the end of every chapter, the Rust validator automatically appends a compact, BOOX Picco-friendly summary section (no wide tables, no English spoilers):
+At the end of every chapter, the Rust validator automatically appends a compact, BOOX Picco-friendly summary section (single-column list, no wide tables):
 - **New German words in this chapter** (count)
 - **Total Germanised vocabulary** (cumulative lemma count)
 - **German text in this chapter** (percentage of word tokens)
 - **Phase** (Phase 1 / 2 / 3)
-- **New words introduced** (compact comma-separated list of the new German lemmas, without English translations).
+- **Neue Wörter (in-context glossary):** Clean bullet list of `<strong>German</strong> (in-context English meaning)` — e.g. `<strong>der Schritt</strong> (ladder step)` or `<strong>die Karte</strong> (union card)`. Every `context_gloss` must reflect the exact meaning replaced *in that chapter*, not a generic unrelated dictionary sense. (The story prose itself stays free of inline translations.)

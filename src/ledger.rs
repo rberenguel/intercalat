@@ -565,7 +565,7 @@ pub fn generate_chapter_prompt(book_dir: &Path, chapter_num: usize) -> Result<St
     md.push_str("    { \"index\": 0, \"kind\": \"paragraph\", \"html\": \"...\" }\n");
     md.push_str("  ],\n");
     md.push_str("  \"introduced_words\": [\n");
-    md.push_str("    { \"en_lemma\": \"city\", \"de_display\": \"die Stadt\", \"de_forms\": [\"Stadt\", \"Städte\"] }\n");
+    md.push_str("    { \"en_lemma\": \"step\", \"de_display\": \"die Stufe\", \"de_forms\": [\"Stufe\", \"Stufen\"], \"context_gloss\": \"stair / ladder step\" }\n");
     md.push_str("  ],\n");
     md.push_str("  \"notes\": \"\"\n");
     md.push_str("}\n```\n\n");
